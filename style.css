@@ -1,0 +1,489 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.main {
+    height: 80vh;
+    width: 100%;
+    background-image: url(bg.jpg);
+    background-size: max(1000px, 100%) cover;
+    background-position: center center;
+    position: relative;
+    background-repeat: no-repeat;
+}
+
+.hero {
+    background-color: black;
+    opacity: 0.6;
+    height: 80vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    height: 80px;
+    width: 60vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .img {
+    height: 40px;
+    position: relative;
+    z-index: 5;
+}
+
+nav .sign {
+    color: white;
+    background-color: red;
+    height: 30px;
+    width: 70px;
+    border: none;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    position: relative;
+    z-index: 5;
+    cursor: pointer;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    gap: 23px;
+    height: 80vh;
+    width: 100%;
+    color: white;
+    z-index: 5;
+}
+
+.content> :nth-child(1) {
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.content> :nth-child(2) {
+    font-size: 20px;
+    font-weight: 300;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.content> :nth-child(3),
+.foot {
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.btns input {
+    color: white;
+    background-color: black;
+    opacity: 0.5;
+    font-weight: bold;
+    padding: 14px 101px 14px 7px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.btns .start {
+    height: 46px;
+    width: 180px;
+    background-color: red;
+    color: white;
+    font-size: 22px;
+    padding: 1px 9px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.separate {
+    height: 3px;
+    width: 100%;
+    background-color: red;
+}
+
+.movies {
+    height: 340px;
+    padding: 50px 120px 20px 120px;
+}
+
+.movies h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.movies .list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    position: relative;
+    top: 30px;
+}
+
+.movies .list img {
+    height: auto;
+    width: 170px;
+    border-radius: 8px;
+}
+
+.movies .list img:hover {
+    position: relative;
+    top: -8px;
+}
+
+.reasons {
+    height: 400px;
+    width: calc(100%-240px);
+    padding: 0px 120px;
+}
+
+.reasons>h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.reasons .box {
+    display: flex;
+    margin-left: 60px;
+    gap: 15px;
+}
+
+.reasons .box .reason {
+    height: 310px;
+    width: 230px;
+    position: relative;
+    top: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 18px;
+    background-color: rgb(17, 24, 41);
+}
+
+.reasons .box .reason h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.reasons .box .reason p {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    font-size: 15px;
+    margin-top: 20px;
+    color: rgb(220, 236, 250);
+}
+
+.faq {
+    height: auto;
+    max-width: 90vw;
+    margin: auto;
+    padding: 20px 120px;
+    margin-bottom: 20px;
+}
+
+.faq .head {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.faq .qs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    top: 19px;
+}
+
+.faq .question {
+    height: 80px;
+    width: 80vw;
+    background-color: rgb(59, 59, 59);
+    padding: 5px 30px 5px 30px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq .question:hover {
+    background-color: rgb(92, 89, 89);
+}
+
+.faq .question p {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    font-size: 24px;
+    color: #fff;
+}
+
+.ready{
+    display: flex;
+    text-align: center;
+}
+footer .first {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+}
+
+footer .first .endinp {
+    color: white;
+    background-color: black;
+    opacity: 0.5;
+    font-weight: bold;
+    border: 1px solid white;
+    border-radius: 4px
+}
+
+footer .first .endbtn {
+    height: 46px;
+    width: 200px;
+    background-color: red;
+    color: white;
+    font-size: 22px;
+    padding: 1px 9px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.anc {
+    color: white;
+    position: relative;
+    top: 30px;
+    left: 9vw;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: space-around;
+    max-width: 80vw;
+    margin: auto;
+    gap: 23px;
+}
+
+.footer .footer1 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 60px;
+    gap: 23px;
+}
+
+.footer .footer1 a {
+    color: white;
+}
+
+#lang {
+    position: relative;
+    top: 120px;
+    left: 9vw;
+    background-color: black;
+    color: white;
+    font-size: large;
+    font-weight: 400;
+    width: 120px;
+    opacity: 0.8;
+    padding: 2px 8px;
+    border: 1px solid white;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+h4 {
+    position: relative;
+    top: 160px;
+    margin-left: 9vw;
+    height: 100px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+@media screen and (max-width: 1200px) {
+   .content> :nth-child(1) {
+        font-size: 35px;
+        font-weight: 800;
+        text-align: center;
+    }
+
+    .content> :nth-child(2) {
+        font-size: 16px;
+        font-weight: 300;
+        font-family: sans-serif;
+        text-align: center;
+    }
+
+    .content> :nth-child(3),
+    .foot {
+        font-size: 15px;
+        font-weight: 500;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+    }
+
+
+
+
+    .movies {
+        width: calc(100%-24px);
+        height: auto;
+        padding: 50px 12px 50px 12px;
+    }
+
+    .movies .list {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+
+
+
+    .reasons {
+        height: auto;
+        width: calc(100%-60px);
+        padding: 0px 30px;
+        margin-bottom: 40px;
+    }
+    .reasons .box{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        margin-left: 40px;
+    }
+    .reasons .box .reason {
+    height: 280px;
+    width: 200px;
+    position: relative;
+    top: 30px;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 18px;
+    background-color: rgb(17, 24, 41);
+}
+
+.reasons .box .reason h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.reasons .box .reason p {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    font-size: 15px;
+    margin-top: 15px;
+    color: rgb(220, 236, 250);
+}
+
+}
+
+
+@media screen and (max-width:535px) {
+    nav{
+        width: 90vw;
+    }
+    .content{
+        margin: 15px 8px;
+    }
+    .btns{
+        flex-direction: column;
+    }
+
+
+
+  .movies .list img {
+    height: auto;
+    width: 120px;
+    border-radius: 8px;
+}
+
+
+
+
+.reasons {
+    height: auto;
+    width: calc(100%-40px);
+    padding: 0px 20px;
+}
+.reasons .box{
+    margin-left: 20px;
+}
+.reasons .box .reason {
+    height: 220px;
+    width: 120px;
+}
+.reasons .box .reason h3 {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.reasons .box .reason p {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+    margin-top: 20px;
+    color: rgb(220, 236, 250);
+}
+
+
+
+.faq{
+    padding: 20px 20px;
+}
+.faq .head {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+}
+.faq .question p {
+    font-family: Geneva, Tahoma, sans-serif;
+    font-weight: 100;
+    font-size: 18px;
+    color: #fff;
+}
+
+
+
+
+.footer{
+    grid-template-columns: 1fr 1fr;
+}
+
+}
